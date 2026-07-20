@@ -1,0 +1,127 @@
+/* ==========================================================================
+   CSS Khusus Halaman Reservasi Tiket - CineTech
+   ========================================================================== */
+
+/* Wadah Utama Formulir (Form Wrapper) */
+.form-wrapper {
+    max-width: 580px;
+    margin: 30px auto;
+    background: #1a1d29; /* Warna abu-abu gelap premium */
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #2e3446; /* Garis batas tipis */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4); /* Efek bayangan tegas */
+}
+
+/* Judul Form */
+.form-wrapper h3 {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+/* Sub-deskripsi di bawah judul */
+.form-wrapper p {
+    color: #a0a5b5;
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Jarak antar baris input */
+.form-group {
+    margin-bottom: 24px;
+    position: relative;
+}
+
+/* Label Input */
+.form-group label {
+    display: block;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+    color: #ced4da; /* Warna teks abu terang agar kontras */
+    letter-spacing: 0.3px;
+}
+
+/* Elemen Input Teks & Select Option */
+.form-control, .form-select {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 15px;
+    background-color: #12141c; /* Warna input lebih gelap dari latar form */
+    border: 1px solid #2e3446;
+    border-radius: 10px;
+    color: #ffffff;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Efek saat Komponen Input Diklik (Focus) */
+.form-control:focus, .form-select:focus {
+    border-color: #ffc107; /* Berubah menjadi kuning emas khas bioskop */
+    box-shadow: 0 0 0 3px rgba(255, 193, 7, 0.15); /* Pendaran cahaya halus */
+}
+
+/* Gaya Khusus untuk Input yang Tidak Bisa Diubah (Film Pilihan / Readonly) */
+.form-control[readonly] {
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #ffc107; /* Judul film otomatis berwarna emas */
+    font-weight: 600;
+    cursor: not-allowed;
+    border-style: dashed; /* Membedakan visual input biasa dengan readonly */
+}
+
+/* Box Info Total Harga Realtime */
+.alert-info {
+    background: rgba(255, 193, 7, 0.05); /* Latar transparan kekuningan */
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 193, 7, 0.2); /* Bingkai emas tipis */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.alert-info span:first-child {
+    color: #a0a5b5;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Angka Rupiah Realtime */
+.alert-info #totalRealtime {
+    color: #ffc107;
+    font-size: 22px;
+    font-weight: 800;
+    text-shadow: 0 0 10px rgba(255, 193, 7, 0.2);
+}
+
+/* Tombol Submit Utama (Lanjutkan ke Pembayaran) */
+.btn-primary {
+    background-color: #ffc107;
+    color: #12141c;
+    width: 100%;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(255, 193, 7, 0.2);
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #e0a800;
+    transform: translateY(-2px); /* Efek tombol terangkat sedikit */
+    box-shadow: 0 8px 20px rgba(255, 193, 7, 0.3);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
